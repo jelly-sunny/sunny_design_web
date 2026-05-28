@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sunny 的资深 B 端 UI 设计师作品集，聚焦不动产政务、复杂业务系统、数据可视化与设计系统。"
+    />
+    <title>Sunny | B-end Product UI Designer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101619'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-size='30' font-family='Arial' font-weight='700' fill='%23f6f2e9'%3ES%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Sunny portfolio home">
+        <span class="brand-mark">S</span>
+        <span>Sunny</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" data-nav>
+        <a href="#capabilities">能力</a>
+        <a href="#cases">案例</a>
+        <a href="#details">详情</a>
+        <a href="#system">设计系统</a>
+        <a href="#about">关于</a>
+        <a class="nav-cta" href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">B-end Product UI Designer / Enterprise UX / Design Systems</p>
+          <h1>Sunny</h1>
+          <p class="hero-lead">
+            擅长复杂业务系统、数据密集型界面、企业级产品体验设计，把政策流程、业务规则与产品界面组织成可落地的工作台。
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="button primary" href="#cases">View Case Studies</a>
+            <a class="button secondary" href="#system">Design System</a>
+          </div>
+          <dl class="hero-stats" aria-label="作品集关键数据">
+            <div>
+              <dt><span data-count="8">0</span>+</dt>
+              <dd>年政企产品经验</dd>
+            </div>
+            <div>
+              <dt><span data-count="36">0</span></dt>
+              <dd>复杂流程模块</dd>
+            </div>
+            <div>
+              <dt><span data-count="120">0</span>+</dt>
+              <dd>组件与规范沉淀</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="不动产政务产品界面拼贴">
+          <div class="interface-collage">
+            <div class="collage-panel panel-dashboard">
+              <div class="panel-topline">
+                <span>不动产数据驾驶舱</span>
+                <i></i>
+              </div>
+              <div class="metric-grid">
+                <div>
+                  <small>今日受理</small>
+                  <strong>1,284</strong>
+                </div>
+                <div>
+                  <small>办结率</small>
+                  <strong>96.8%</strong>
+                </div>
+                <div>
+                  <small>预警项</small>
+                  <strong>18</strong>
+                </div>
+              </div>
+              <div class="chart-bars">
+                <span style="height: 44%"></span>
+                <span style="height: 67%"></span>
+                <span style="height: 55%"></span>
+                <span style="height: 78%"></span>
+                <span style="height: 62%"></span>
+                <span style="height: 88%"></span>
+                <span style="height: 73%"></span>
+              </div>
+            </div>
+
+            <div class="collage-panel panel-mobile">
+              <div class="phone-shell">
+                <div class="phone-status"></div>
+                <h3>登记预约</h3>
+                <p>房屋转移登记</p>
+                <div class="phone-card active">
+                  <span>资料预审</span>
+                  <b>通过</b>
+                </div>
+                <div class="phone-card">
+                  <span>现场核验</span>
+                  <b>待确认</b>
+                </div>
+                <div class="phone-tabbar">
+                  <i></i><i></i><i></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="collage-panel panel-flow">
+              <div class="panel-topline">
+                <span>跨角色审批流</span>
+                <i></i>
+              </div>
+              <div class="flow-row">
+                <span>申请</span>
+                <b></b>
+                <span>预审</span>
+                <b></b>
+                <span>登簿</span>
+                <b></b>
+                <span>归档</span>
+              </div>
+              <div class="flow-list">
+                <p><i class="dot green"></i> 税务联核完成</p>
+                <p><i class="dot blue"></i> 权属信息待复核</p>
+                <p><i class="dot amber"></i> 材料影像需补正</p>
+              </div>
+            </div>
+
+            <div class="collage-panel panel-components">
+              <div class="component-strip">
+                <span class="chip selected">受理中</span>
+                <span class="chip">已登簿</span>
+                <span class="chip warning">补正</span>
+              </div>
+              <div class="mini-table">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="capabilities section-shell" id="capabilities">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Capabilities</p>
+          <h2>把复杂政务业务转译为清晰、可执行、可扩展的产品体验。</h2>
+        </div>
+        <div class="capability-grid">
+          <article class="capability-card reveal">
+            <div class="cap-icon icon-workflow"></div>
+            <h3>Complex Workflow Design</h3>
+            <p>梳理多部门、多角色、多状态的审批链路，压缩用户理解成本。</p>
+          </article>
+          <article class="capability-card reveal">
+            <div class="cap-icon icon-saas"></div>
+            <h3>Gov SaaS Dashboard UI</h3>
+            <p>为监管、受理、统计、运维等场景建立高密度但可扫描的界面结构。</p>
+          </article>
+          <article class="capability-card reveal">
+            <div class="cap-icon icon-system"></div>
+            <h3>Design System</h3>
+            <p>沉淀表格、筛选、状态、表单、审批组件，支撑多端一致性。</p>
+          </article>
+          <article class="capability-card reveal">
+            <div class="cap-icon icon-chart"></div>
+            <h3>Data Visualization</h3>
+            <p>针对业务指标、区域分布、风险预警设计低噪声的数据表达。</p>
+          </article>
+          <article class="capability-card reveal">
+            <div class="cap-icon icon-enterprise"></div>
+            <h3>Enterprise UX</h3>
+            <p>兼顾管理者、窗口人员、审核人员与公众用户的任务效率。</p>
+          </article>
+          <article class="capability-card reveal">
+            <div class="cap-icon icon-ai"></div>
+            <h3>AI / Automation Tools UI</h3>
+            <p>设计材料识别、智能分派、异常预警等自动化辅助工具界面。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cases section-shell" id="cases">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Case Studies</p>
+          <h2>精选项目案例</h2>
+          <p>
+            以下案例为虚构但贴近真实业务的不动产政务产品设计，用于展示复杂系统分析、界面组织、规范沉淀与落地协作能力。
+          </p>
+        </div>
+
+        <div class="case-filters reveal" role="tablist" aria-label="案例筛选">
+          <button class="filter-button active" type="button" data-filter="all" aria-selected="true">All</button>
+          <button class="filter-button" type="button" data-filter="GovTech">GovTech</button>
+          <button class="filter-button" type="button" data-filter="Mini Program">Mini Program</button>
+          <button class="filter-button" type="button" data-filter="App">App</button>
+          <button class="filter-button" type="button" data-filter="Dashboard">Dashboard</button>
+          <button class="filter-button" type="button" data-filter="Design System">Design System</button>
+          <button class="filter-button" type="button" data-filter="Workflow">Workflow</button>
+        </div>
+
+        <div class="case-grid" data-case-grid>
+          <article class="case-card reveal" data-tags="GovTech Mini Program Workflow" data-target="case-mini">
+            <div class="case-preview preview-mini">
+              <div class="mini-program-frame">
+                <div class="mini-header">
+                  <span>不动产登记</span>
+                  <i></i>
+                </div>
+                <div class="mini-hero">
+                  <small>线上预审进度</small>
+                  <strong>材料已通过</strong>
+                </div>
+                <div class="mini-steps">
+                  <span class="done"></span><span class="done"></span><span></span><span></span>
+                </div>
+                <div class="mini-service-grid">
+                  <b></b><b></b><b></b><b></b>
+                </div>
+              </div>
+            </div>
+            <div class="case-body">
+              <p class="case-type">Mini Program / Gov Service</p>
+              <h3>不动产登记政务小程序</h3>
+              <p>面向公众用户的预约、材料预审、进度查询与电子证照领取体验重构。</p>
+              <dl>
+                <div><dt>我的角色</dt><dd>主导 UI/UX、流程梳理、设计规范</dd></div>
+                <div><dt>设计挑战</dt><dd>降低政策术语与材料要求带来的办理门槛</dd></div>
+                <div><dt>关键成果</dt><dd>预约转化提升 31%，窗口咨询重复率下降 22%</dd></div>
+              </dl>
+              <div class="tag-row">
+                <span>GovTech</span><span>Mini Program</span><span>Workflow</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-tags="GovTech App Workflow Design System" data-target="case-app">
+            <div class="case-preview preview-app">
+              <div class="app-shell">
+                <div class="app-sidebar">
+                  <i></i><i></i><i></i><i></i>
+                </div>
+                <div class="app-main">
+                  <div class="app-toolbar"></div>
+                  <div class="app-list">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="app-detail">
+                    <b></b><b></b><b></b><b></b>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="case-body">
+              <p class="case-type">Mobile App / Field Operation</p>
+              <h3>不动产综合受理 App</h3>
+              <p>为窗口与外勤人员设计移动受理、影像采集、材料核验和任务协同。</p>
+              <dl>
+                <div><dt>我的角色</dt><dd>移动端体验、组件规范、研发走查</dd></div>
+                <div><dt>设计挑战</dt><dd>在小屏中承载高频录入、拍照核验与异常处理</dd></div>
+                <div><dt>关键成果</dt><dd>单件受理耗时下降 18%，补录错误率下降 27%</dd></div>
+              </dl>
+              <div class="tag-row">
+                <span>App</span><span>Workflow</span><span>Design System</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-tags="GovTech Dashboard DataViz" data-target="case-dashboard">
+            <div class="case-preview preview-dashboard">
+              <div class="dashboard-mock">
+                <div class="dash-map">
+                  <i></i><i></i><i></i>
+                </div>
+                <div class="dash-side">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="dash-chart">
+                  <b style="height: 46%"></b>
+                  <b style="height: 68%"></b>
+                  <b style="height: 52%"></b>
+                  <b style="height: 83%"></b>
+                  <b style="height: 71%"></b>
+                </div>
+              </div>
+            </div>
+            <div class="case-body">
+              <p class="case-type">Dashboard / Data Visualization</p>
+              <h3>不动产数据监管驾驶舱</h3>
+              <p>服务管理层的办件监测、风险预警、区域热力与业务趋势分析平台。</p>
+              <dl>
+                <div><dt>我的角色</dt><dd>信息架构、指标体系、可视化规范</dd></div>
+                <div><dt>设计挑战</dt><dd>避免大屏炫技，让监管者快速定位异常与原因</dd></div>
+                <div><dt>关键成果</dt><dd>异常定位路径从 5 步缩短到 2 步</dd></div>
+              </dl>
+              <div class="tag-row">
+                <span>Dashboard</span><span>DataViz</span><span>GovTech</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-tags="GovTech Workflow Design System Dashboard" data-target="case-admin">
+            <div class="case-preview preview-admin">
+              <div class="admin-mock">
+                <div class="admin-tree">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <div class="admin-table">
+                  <i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <div class="admin-panel">
+                  <b></b><b></b><b></b>
+                </div>
+              </div>
+            </div>
+            <div class="case-body">
+              <p class="case-type">Admin Console / Permission</p>
+              <h3>多角色审批与权限管理后台</h3>
+              <p>将组织、岗位、事项、数据权限与审批动作统一为可配置后台。</p>
+              <dl>
+                <div><dt>我的角色</dt><dd>后台架构、权限模型表达、表格体验</dd></div>
+                <div><dt>设计挑战</dt><dd>让复杂权限关系可理解、可配置、可追溯</dd></div>
+                <div><dt>关键成果</dt><dd>权限配置培训时间减少 40%</dd></div>
+              </dl>
+              <div class="tag-row">
+                <span>Workflow</span><span>Design System</span><span>Dashboard</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="details section-shell" id="details">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Case Details</p>
+          <h2>项目详情展示</h2>
+        </div>
+
+        <div class="detail-stack">
+          <article class="case-detail reveal" id="case-mini" data-case-detail>
+            <div class="detail-title">
+              <p class="eyebrow">01 / Mini Program</p>
+              <h3>不动产登记政务小程序</h3>
+            </div>
+            <div class="detail-grid">
+              <section>
+                <h4>Background</h4>
+                <p>用户办理登记前需要理解事项类型、材料清单、预约规则和办理进度，原流程依赖窗口咨询与纸质说明。</p>
+              </section>
+              <section>
+                <h4>Problem</h4>
+                <p>政策语言难理解，材料补正原因分散，线上预约与线下受理之间缺少连续的状态反馈。</p>
+              </section>
+              <section>
+                <h4>Process</h4>
+                <p>拆解 12 类高频事项，建立“事项选择、材料预审、预约排队、进度追踪、证照领取”的主路径。</p>
+              </section>
+              <section>
+                <h4>Solution</h4>
+                <p>用任务化卡片替代说明文档，将材料要求转为可勾选清单，并提供补正原因、示例图和下一步动作。</p>
+              </section>
+              <section>
+                <h4>Impact</h4>
+                <p>预约转化提升 31%，窗口重复咨询下降 22%，用户能在小程序内完成主要状态确认。</p>
+              </section>
+              <section>
+                <h4>UI Highlights</h4>
+                <p>步骤条、材料清单、证照卡片、进度时间线保持同一信息层级，适配弱网络和高频返回查看。</p>
+              </section>
+            </div>
+          </article>
+
+          <article class="case-detail reveal" id="case-app" data-case-detail>
+            <div class="detail-title">
+              <p class="eyebrow">02 / Mobile App</p>
+              <h3>不动产综合受理 App</h3>
+            </div>
+            <div class="detail-grid">
+              <section>
+                <h4>Background</h4>
+                <p>窗口与外勤人员需要在移动端完成材料采集、权属核验、异常标记与任务流转。</p>
+              </section>
+              <section>
+                <h4>Problem</h4>
+                <p>原 App 页面入口分散，拍照、录入、核验之间频繁跳转，导致受理过程被打断。</p>
+              </section>
+              <section>
+                <h4>Process</h4>
+                <p>跟随现场作业走查，将高频动作聚合到单个任务页，并按办理状态定义底部主操作。</p>
+              </section>
+              <section>
+                <h4>Solution</h4>
+                <p>设计任务详情、影像采集、字段校验、异常补录、离线草稿和同步状态，保证移动端连续作业。</p>
+              </section>
+              <section>
+                <h4>Impact</h4>
+                <p>单件受理耗时下降 18%，补录错误率下降 27%，研发复用移动组件 40+。</p>
+              </section>
+              <section>
+                <h4>UI Highlights</h4>
+                <p>采用紧凑表单、可折叠区块、状态固定栏和低干扰提示，避免移动端信息拥挤。</p>
+              </section>
+            </div>
+          </article>
+
+          <article class="case-detail reveal" id="case-dashboard" data-case-detail>
+            <div class="detail-title">
+              <p class="eyebrow">03 / Dashboard</p>
+              <h3>不动产数据监管驾驶舱</h3>
+            </div>
+            <div class="detail-grid">
+              <section>
+                <h4>Background</h4>
+                <p>管理层需要查看全域办件趋势、风险事项、区域压力和部门协同效率。</p>
+              </section>
+              <section>
+                <h4>Problem</h4>
+                <p>旧版大屏指标堆叠严重，视觉噪声高，异常数据缺少可追踪路径。</p>
+              </section>
+              <section>
+                <h4>Process</h4>
+                <p>与业务方共建指标字典，将指标分为态势、效率、质量、风险四类，并定义钻取层级。</p>
+              </section>
+              <section>
+                <h4>Solution</h4>
+                <p>建立监管首页、风险列表、区域钻取和事项明细页，图表强调比较、趋势和异常解释。</p>
+              </section>
+              <section>
+                <h4>Impact</h4>
+                <p>异常定位路径由 5 步缩短到 2 步，周报数据整理时间减少约 35%。</p>
+              </section>
+              <section>
+                <h4>UI Highlights</h4>
+                <p>图表配色控制在低饱和范围，重点风险用单一强调色，避免“装饰型大屏”。</p>
+              </section>
+            </div>
+          </article>
+
+          <article class="case-detail reveal" id="case-admin" data-case-detail>
+            <div class="detail-title">
+              <p class="eyebrow">04 / Admin Console</p>
+              <h3>多角色审批与权限管理后台</h3>
+            </div>
+            <div class="detail-grid">
+              <section>
+                <h4>Background</h4>
+                <p>政务系统需要同时管理组织、岗位、事项、数据范围、审批动作与审计记录。</p>
+              </section>
+              <section>
+                <h4>Problem</h4>
+                <p>权限模型抽象，业务人员难以判断配置影响范围，误配后排查成本高。</p>
+              </section>
+              <section>
+                <h4>Process</h4>
+                <p>将权限对象拆为“谁、在哪、对什么、能做什么”，并设计影响预览和变更记录。</p>
+              </section>
+              <section>
+                <h4>Solution</h4>
+                <p>用树表联动、权限矩阵、批量配置、冲突提示和审计抽屉提升配置透明度。</p>
+              </section>
+              <section>
+                <h4>Impact</h4>
+                <p>权限配置培训时间减少 40%，上线后主要角色配置无需研发介入。</p>
+              </section>
+              <section>
+                <h4>UI Highlights</h4>
+                <p>表格、筛选器、状态标签和抽屉详情统一到组件规范，支撑后续模块扩展。</p>
+              </section>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="design-system section-shell" id="system">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Design System Fragments</p>
+          <h2>像真实规范文档一样组织组件、状态与数据表达。</h2>
+        </div>
+        <div class="system-board reveal">
+          <div class="system-card palette-card">
+            <h3>Color Tokens</h3>
+            <div class="swatches">
+              <span style="--swatch:#11181c"><b>Graphite</b></span>
+              <span style="--swatch:#dbe7e9"><b>Fog Blue</b></span>
+              <span style="--swatch:#6ea79a"><b>Cold Green</b></span>
+              <span style="--swatch:#f5f1e8"><b>Ivory</b></span>
+              <span style="--swatch:#d6dadd"><b>Silver</b></span>
+            </div>
+          </div>
+
+          <div class="system-card type-card">
+            <h3>Typography</h3>
+            <p class="type-xl">政务业务工作台</p>
+            <p class="type-md">事项受理 / 权属核验 / 风险预警</p>
+            <p class="type-sm">正文用于解释规则、材料要求和状态原因，优先保证清晰度。</p>
+          </div>
+
+          <div class="system-card controls-card">
+            <h3>Controls</h3>
+            <div class="control-row">
+              <button class="demo-button primary" type="button">提交预审</button>
+              <button class="demo-button" type="button">保存草稿</button>
+            </div>
+            <label class="demo-field">
+              <span>权利人姓名</span>
+              <input type="text" value="林知予" aria-label="权利人姓名示例" />
+            </label>
+            <div class="filter-chip-row">
+              <span class="filter-chip active">全部事项</span>
+              <span class="filter-chip">待补正</span>
+              <span class="filter-chip">已归档</span>
+            </div>
+          </div>
+
+          <div class="system-card table-card">
+            <h3>Data Table</h3>
+            <table>
+              <thead>
+                <tr><th>事项</th><th>状态</th><th>时限</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>转移登记</td><td><span class="status ok">已办结</span></td><td>1 日</td></tr>
+                <tr><td>抵押登记</td><td><span class="status warn">补正</span></td><td>3 日</td></tr>
+                <tr><td>查封登记</td><td><span class="status info">审核中</span></td><td>2 日</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="system-card chart-card">
+            <h3>Chart Pattern</h3>
+            <div class="line-chart" aria-label="办件趋势图">
+              <span style="--x:7%;--y:68%"></span>
+              <span style="--x:25%;--y:48%"></span>
+              <span style="--x:43%;--y:55%"></span>
+              <span style="--x:61%;--y:31%"></span>
+              <span style="--x:80%;--y:38%"></span>
+            </div>
+            <div class="chart-legend"><i></i> 办件效率趋势</div>
+          </div>
+
+          <div class="system-card mobile-card">
+            <h3>Mobile Components</h3>
+            <div class="mobile-component">
+              <b>材料清单</b>
+              <span>身份证明 <i>已上传</i></span>
+              <span>购房合同 <i>待核验</i></span>
+              <span>完税凭证 <i>需补正</i></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-shell" id="about">
+        <div class="about-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Sunny</p>
+            <h2>我关注的不是把界面做满，而是让复杂系统被正确理解、稳定使用和持续演进。</h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              Sunny 是一名专注 B 端与政企数字化产品的 UI/UX 设计师，长期参与不动产登记、政务服务、数据监管和企业后台类产品建设。
+            </p>
+            <p>
+              工作中习惯先还原业务对象、角色关系和状态流转，再进入界面结构与组件细节。她重视与产品、研发、业务专家的共同建模，也会在交付阶段通过规范、走查和组件复用保证设计被稳定落地。
+            </p>
+            <div class="about-list">
+              <span>擅长行业：政务服务 / 不动产登记 / 数据监管 / 企业协同</span>
+              <span>工作方式：业务访谈、流程拆解、原型验证、规范沉淀、研发走查</span>
+              <span>设计理念：用克制的界面承载复杂规则，用系统化方法降低协作成本</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-shell" id="contact">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>如果你正在建设复杂业务系统，我很愿意聊聊产品结构与体验落地。</h2>
+          </div>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:sunny.design@example.com">Contact Me</a>
+            <a class="button secondary" href="#" aria-label="下载作品集 PDF 占位链接">Download Portfolio</a>
+          </div>
+          <div class="contact-links" aria-label="联系方式">
+            <a href="mailto:sunny.design@example.com">sunny.design@example.com</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Behance</a>
+            <a href="#">Dribbble</a>
+            <a href="#">站酷</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Sunny Portfolio</span>
+      <span>Enterprise UX / GovTech / Design Systems</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
